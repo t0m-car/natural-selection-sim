@@ -1,0 +1,11 @@
+[project]
+name = "natural-selection-sim"
+version = "0.1.0"
+description = "Agent-based evolutionary simulation exploring how selfishness and cooperation emerge through natural selection"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["rich>=13.0"]
+
+[project.scripts]
+evolution-sim = "main:main"
